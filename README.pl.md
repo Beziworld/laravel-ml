@@ -7,7 +7,7 @@
 Uczenie maszynowe w czystym PHP, zaprojektowane pod Laravela. Wszystko, co oferował
 [php-ml](https://github.com/jorgecasas/php-ml) (klasyfikacja, regresja, klasteryzacja, Apriori, walidacja krzyżowa,
 TF-IDF, preprocessing, metryki, zapis modeli, sieci neuronowe), zbudowane na utrzymywanym silniku
-[Rubix ML](https://rubixml.com) 3 i opakowane w to, czego naprawdę potrzebuje aplikacja Laravel:
+[Rubix ML](https://rubixml.org) 3 i opakowane w to, czego naprawdę potrzebuje aplikacja Laravel:
 
 - zbiory danych prosto z Eloquenta (`fromQuery()` strumieniuje przez `lazy()`), kolekcji, tablic i plików CSV
 - rzutowanie cech: liczby, kategorie, wartości logiczne, daty, tekst; imputacja, one-hot, normalizacja, TF-IDF
@@ -51,7 +51,7 @@ php artisan vendor:publish --tag=ml-config   # opcjonalnie
 ```
 
 Wymagania: PHP 8.3+, Laravel 12 lub 13, `ext-zlib`. Opcjonalne
-[rozszerzenie Tensor](https://github.com/RubixML/Tensor) wyraźnie przyspiesza modele liniowe i sieci neuronowe.
+[rozszerzenie Tensor](https://github.com/RubixML/Tensor-Ext) wyraźnie przyspiesza modele liniowe i sieci neuronowe.
 
 Pakiet działa bez konfiguracji. Opcjonalne ustawienia `.env`:
 
